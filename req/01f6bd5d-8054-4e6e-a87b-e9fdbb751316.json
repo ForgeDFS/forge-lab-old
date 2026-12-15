@@ -1,1 +1,1 @@
-{"request_id": "01f6bd5d-8054-4e6e-a87b-e9fdbb751316", "state": "building", "at_utc": "2026-12-15T01:01:41Z", "picked_up_utc": "2026-12-15T01:01:29Z", "build_started_utc": "2026-12-15T01:01:41Z"}
+{"request_id": "01f6bd5d-8054-4e6e-a87b-e9fdbb751316", "state": "finishing: validating and publishing", "at_utc": "2026-12-15T01:09:16Z", "result": "built", "finished_utc": "2026-12-15T01:09:16Z"}
